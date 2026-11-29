@@ -1,0 +1,31 @@
+source assets/reference/miku_poses.png (1344, 896)
+pitch x 8.910 phase 1.25
+pitch y 8.990 phase 1.25
+grid 150 x 99 cells
+distinct source colours 79908
+palette 25 colours
+  A #6fcae2
+  B #111d37
+  C #3b8598
+  D #486074
+  E #1c2c45
+  F #f6e2d8
+  G #e0eaee
+  H #beeef8
+  I #66abbf
+  J #b8c1c9
+  K #274a60
+  L #43a634
+  M #808b98
+  N #3b384c
+  O #677784
+  P #91d3e4
+  Q #a1a5b1
+  R #f1b5b1
+  S #6f3242
+  T #b1434e
+  U #d78889
+  V #38743a
+  W #205234
+  X #9cca8d
+  Y #589659
