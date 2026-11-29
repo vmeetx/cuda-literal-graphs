@@ -1,8 +1,8 @@
 # cuda-literal-graphs
 
-so cuda graphs arent graphs and i had some time in my university so i was like hey what if you could like more deterministically map out and see execution of every fucking work or kernel youre running and thats pretty doable so i built that , cuda graphs that are like literally graphs 
+so cuda graphs arent graphs and i had some time in my university so i was like hey what if you could like more deterministically map out and see execution of every work or kernel youre running and thats pretty doable so i built that , cuda graphs that are like literally graphs 
 
-ai generated readmes for pet projects are disgusting i thought itd be fine for this one guh it did NOT sound like me, but anyway heres what i fucked around with
+ai generated readmes for pet projects are disgusting i thought itd be fine for this one guh it did NOT sound like me, but anyway heres what i played around with
 
 ![Miku walking a diamond: two branches on two streams, then a join](media/diamond.gif)
 
